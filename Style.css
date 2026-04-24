@@ -1,0 +1,156 @@
+
+body {
+    background: linear-gradient(135deg,#4CAF50,#2196F3);
+    height: 100vh;
+}
+.navbar { margin-bottom: 20px; }
+.card { border-radius: 15px; padding: 30px; }
+.btn-custom {
+    background-color: black; color: white; width: 100%;
+    transition: all 0.3s;
+}
+.card { border-radius: 15px; padding: 30px; }
+.btn-custom {
+    background-color: black; color: white; width: 100%;
+    transition: all 0.3s;
+}
+.btn-custom:hover { background-color: rgb(8, 197, 49); color: white; }
+.input-group-text { background-color: #f0f0f0; cursor: pointer; }
+.btn-custom:hover { background-color: rgb(10, 224, 21); color: white; }
+.input-group-text { background-color: #f0f0f0; cursor: pointer; }
+.btn-custom {
+    background-color: black; color: white; width: 100%;
+    transition: all 0.3s;
+}
+.btn-custom:hover { background-color: rgb(44, 194, 7); color: white; }
+.input-group-text { background-color: #f0f0f0; cursor: pointer; }
+.card {
+    border-radius: 15px;
+    padding: 20px;
+}
+.form-container {
+    background-color: rgba(255,255,255,0.1); /* Optional: slight transparent overlay */
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* spacing between inputs */
+}
+
+/* Navbar */
+.navbar { margin-bottom: 20px; }
+
+/* Form container (landscape-style) */
+.form-container {
+    max-width: 850px;
+    width: 90%;
+    background-color: rgba(255,255,255,0.05); /* slight transparency */
+    border-radius: 15px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Inputs & textarea */
+.form-container input,
+.form-container textarea {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Radio buttons spacing */
+.form-check-inline { margin-right: 15px; }
+
+/* Message */
+.message {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Button */
+.btn-success { transition: all 0.3s; }
+.btn-success:hover { background-color: #28a745cc; }
+
+.form-check-input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    border-radius: 50% !important;
+    appearance: auto;
+}
+
+.quiz-container {
+    background: white;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 800px;
+}
+
+.timer {
+    font-size: 20px;
+    font-weight: bold;
+    color: red;
+    text-align: right;
+}
+
+
+.result-container {
+    max-width: 800px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+.correct { color: green; font-weight: bold; }
+.wrong { color: red; font-weight: bold; }
+
+
+
+
+
+
+/* Card container */
+.form-container {
+    background: white;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 12px;
+    max-width: 700px;
+}
+
+/* Smaller text */
+h3 {
+    font-size: 20px;
+}
+
+.form-control, .btn, label {
+    font-size: 14px;
+}
+
+
+/*result............*/
+h2 {
+    font-size: 20px;
+}
+p {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.fs-4 {
+    font-size: 16px !important;
+}
+
+.correct {
+    color: green;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.wrong {
+    color: red;
+    font-weight: 500;
+    font-size: 14px;
+}
