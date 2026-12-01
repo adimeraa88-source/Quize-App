@@ -8,7 +8,7 @@ if(!isset($_SESSION['role']) || $_SESSION['role'] != 'admin'){
     exit;
 }
 
-// Join users + results
+// taken quize users + results
 $sql = "SELECT users.email, results.score, results.total, results.created_at
         FROM results
         JOIN users ON users.ID = results.user_id
